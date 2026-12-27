@@ -1,0 +1,35 @@
+@font-face { font-family: Montserrat; font-weight: 800; font-display: swap; src: url(montserrat-latin-800-normal.woff2) format("woff2"); }
+
+:root { --oranye: #FF6A2B; --tinta: #17130E; --krem: #FFF4E4; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--krem); color: var(--tinta); font: 1.0625rem/1.65 system-ui, "Segoe UI", Roboto, sans-serif; overflow-wrap: break-word; }
+h1, h2, .nama { font-family: Montserrat, system-ui, sans-serif; font-weight: 800; line-height: 1.15; letter-spacing: -.01em; }
+h1 { font-size: clamp(2rem, 7vw, 3.25rem); margin: 0 0 1rem; }
+h2 { font-size: 1.375rem; margin: 2.75rem 0 .5rem; }
+p, ul, ol { margin: 0 0 1rem; }
+li { margin-bottom: .4rem; }
+a { color: inherit; text-decoration-color: var(--oranye); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+a:hover { background: var(--oranye); }
+a:active { background: var(--tinta); color: var(--krem); }
+a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+
+header, main, footer, .sampul { padding-inline: max(1.25rem, calc((100% - 44rem) / 2)); }
+header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5rem; padding-block: .75rem; }
+header a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+.nama { gap: .5rem; margin-right: auto; font-size: 1.25rem; text-decoration: none; }
+main { padding-block: 2.5rem 3.5rem; }
+footer { border-top: 3px solid var(--tinta); }
+
+/* Home: the brand block is the one loud element, everything below it stays quiet. */
+.sampul { background: var(--oranye); padding-block: 3.5rem; }
+/* The symbol file has empty space on its left; pull it back to the text edge. */
+.sampul img { display: block; margin: 0 0 1.5rem -17px; }
+.sampul p { max-width: 34rem; margin: 0; font-size: 1.1875rem; }
+.sampul + main { padding-top: .5rem; }
+.kanal { list-style: none; padding: 0; }
+.kanal li { margin: 0; border-bottom: 2px solid var(--tinta); }
+.kanal a { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; padding: .85rem .25rem; text-decoration: none; }
+.kanal b { font-weight: 700; }
+
+@media (max-width: 30rem) { .nama { flex-basis: 100%; } }
